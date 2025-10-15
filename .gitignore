@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.egg-info/
+*.egg
+*.whl
+
+# Virtual environment
+venv/
+env/
+ENV/
+*.env
+
+# Byte-compiled / cached
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info
+*.eggs
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# FastAPI / general
+*.db
+*.sqlite3
+
+# LangChain / embeddings / vectorstores
+*.faiss
+*.index
+*.pkl
+
+# PDFs / uploads
+*.pdf
+
+# dotenv
+.env
